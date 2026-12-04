@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <%- include('../secciones/head'); %>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <main>
+        <div class="container">
+            <%- include('../secciones/menu'); %>
+                <br><br>
+                <h1>Sobre Nosotros</h1>
+                <hr>
+
+                <!-- Presentación -->
+                <section class="text-center my-4">
+                    <h2>Cuidamos a tu mejor amigo</h2>
+                    <p class="lead">
+                        Huellitass UT es una veterinaria que cuida la salud y el bienestar de las mascotas
+                        con cariño, profesionalismo y mucha paciencia.
+                    </p>
+                </section>
+
+                <!-- Misión y visión -->
+                <section class="row g-4 my-4">
+                    <div class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h4 text-success">Misión</h3>
+                                <p class="card-text">
+                                    Cuidar la salud de las mascotas con cariño y responsabilidad, y orientar
+                                    a sus dueños para que les den la mejor vida posible.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h4 text-success">Visión</h3>
+                                <p class="card-text">
+                                    Ser una veterinaria de confianza para las familias de la comunidad,
+                                    reconocida por su buen trato y su servicio de calidad.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Servicios -->
+                <section class="my-5">
+                    <h2 class="text-center mb-4">Nuestros servicios</h2>
+                    <div class="row g-3 text-center">
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-white rounded shadow-sm h-100">
+                                <div class="fs-1"></div>
+                                <h3 class="h6 mt-2">Consultas generales</h3>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-white rounded shadow-sm h-100">
+                                <div class="fs-1"></div>
+                                <h3 class="h6 mt-2">Vacunación</h3>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-white rounded shadow-sm h-100">
+                                <div class="fs-1"></div>
+                                <h3 class="h6 mt-2">Desparasitación</h3>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-white rounded shadow-sm h-100">
+                                <div class="fs-1"></div>
+                                <h3 class="h6 mt-2">Citas en línea</h3>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Valores -->
+                <section class="my-5">
+                    <h2 class="text-center mb-4">Lo que nos importa</h2>
+                    <ul class="list-group">
+                        <li class="list-group-item"><strong>Cariño:</strong> tratamos a cada mascota como si fuera
+                            nuestra.</li>
+                        <li class="list-group-item"><strong>Responsabilidad:</strong> cuidamos cada detalle de su salud.
+                        </li>
+                        <li class="list-group-item"><strong>Confianza:</strong> te explicamos todo con claridad y sin
+                            prisas.</li>
+                    </ul>
+                </section>
+
+                <!-- Botón para agendar -->
+                <section class="text-center my-5">
+                    <p class="lead">¿Listo para cuidar a tu mascota?</p>
+                    <a href="/insertarCita" class="btn btn-success btn-lg">Agendar una cita</a>
+                </section>
+        </div>
+    </main>
+
+    <footer class="footer mt-auto py-3 bg-light">
+        <%- include('../secciones/footer'); %>
+    </footer>
+
+</body>
+
+</html>

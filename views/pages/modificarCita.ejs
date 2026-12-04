@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <%- include('../secciones/head'); %>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <main>
+        <div class="container">
+            <%- include('../secciones/menu'); %>
+
+                <h1>Huelllitas UT</h1>
+
+                <!-- Contenido de la página -->
+                <div class="row mt-5">
+                    <div class="col-2"></div>
+                    <div class="col-8">
+                        <form action="/modificarCita" method="POST">
+                            <% citas.forEach((cita)=> { %>
+                                <input type="hidden" name="idCita" value="<%= cita.idCita %>">
+
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h2>Modificar Cita</h2>
+                                    </div>
+                                    <div class="card-body">
+                                        <input type="text" class="form-control" readonly="true" name="idCita"
+                                            id="idCita" value="<%= cita.idCita %>" placeholder="ID de la cita" />
+                                        <br />
+                                        <input type="text" class="form-control" name="nombreMascota" id="nombreMascota"
+                                            value="<%= cita.nombreMascota %>" placeholder="Nombre de la mascota" />
+                                        <br />
+                                        <input type="text" class="form-control" name="especie" id="especie"
+                                            value="<%= cita.especie %>" placeholder="Especie" />
+                                        <br />
+                                        <input type="number" class="form-control" name="edad" id="edad"
+                                            value="<%= cita.edad %>" placeholder="Edad" />
+                                        <br />
+                                        <input type="text" class="form-control" name="nombreDueno" id="nombreDueno"
+                                            value="<%= cita.nombreDueno %>" placeholder="Nombre del dueño" />
+                                        <br />
+                                        <input type="date" class="form-control" name="fecha" id="fecha"
+                                            value="<%= cita.fecha %>" />
+                                        <br />
+                                        <input type="time" class="form-control" name="hora" id="hora"
+                                            value="<%= cita.hora %>" />
+                                        <br />
+                                        <input type="text" class="form-control" name="motivo" id="motivo"
+                                            value="<%= cita.motivo %>" placeholder="Motivo de la cita" />
+                                    </div>
+                                    <div class="card-footer">
+                                        <a class="btn btn-secondary" href="/listarCita">Cancelar </a>
+                                        <button type="submit" class="btn btn-primary">Guardar cambios</button>
+                                    </div>
+                                </div>
+                                <% }); %>
+                        </form>
+                    </div>
+                </div>
+        </div>
+    </main>
+    <footer class="footer mt-auto py-3 bg-light">
+        <%- include('../secciones/footer'); %>
+    </footer>
+
+</body>
+</html>

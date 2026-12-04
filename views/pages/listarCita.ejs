@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <%- include('../secciones/head'); %>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <main>
+        <div class="container">
+            <%- include('../secciones/menu'); %>
+            <br><br>
+                <h1>Huellitass UT</h1>
+
+                <!-- Contenido de la página -->
+                <div class="row mt-5">
+                    <div class="col-1"></div>
+                    <div class="col-10">
+                            <div class="card">
+                            <div class="card-header">
+                                <h2>Citas Agendadas</h2>
+                            </div>
+                            <div class="card-body">
+                                <table class="table table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th>ID</th> 
+                                            <th>Nombre Mascota</th>
+                                            <th>Especie</th>
+                                            <th>Edad</th>
+                                            <th>Dueño</th>
+                                            <th>Fecha Reservada</th>
+                                            <th>Hora</th>
+                                            <th>Motivo</th>
+                                            <th>Editar</th>
+                                            <th>Eliminar</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <% citas.forEach((cita)=> { %>
+                                            <tr class="align-middle">
+                                                <td><%= cita.idCita %></td>
+                                                <td><%= cita.nombreMascota %></td>
+                                                <td><%= cita.especie %></td>
+                                                <td><%= cita.edad %></td>
+                                                <td><%= cita.nombreDueno %></td>
+                                                <td><%= cita.fecha %></td>
+                                                <td><%= cita.hora %></td>
+                                                <td><%= cita.motivo %></td>
+                                                <td>
+                                                    <a class="btn btn-warning" href="/buscarCita/<%= cita.idCita %>">Editar</a>
+                                                </td>
+                                                <td>
+                                                    <a class="btn btn-danger" href="/eliminarCita/<%= cita.idCita %>">Eliminar</a>
+                                                </td>
+                                            </tr>
+                                            <% }); %>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </main>
+
+    <footer class="footer mt-auto py-3 bg-light">
+        <%- include('../secciones/footer'); %>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <%- include('../secciones/head'); %>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <main>
+        <div class="container">
+            <%- include('../secciones/menu'); %>
+            <br><br>
+                <h1>Veterinaria Huellitass UT</h1>
+                <!-- Contenido de la página -->
+                <div class="row mt-5">
+                    <div class="col-2"></div>
+                    <div class="col-8">
+                        <form action="/guardarCita" method="post">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Agendar cita</h2>
+                                </div>
+                                <div class="card-body">
+                                    <input type="text" class="form-control" name="nombreMascota" id="nombreMascota"
+                                        placeholder="Nombre de la mascota" />
+                                    <br />
+                                    <input type="text" class="form-control" name="especie" id="especie"
+                                        placeholder="Especie de la mascota" />
+                                    <br />
+                                    <input type="number" class="form-control" name="edad" id="edad"
+                                        placeholder="Edad de la mascota" />
+                                    <br />
+                                    <input type="text" class="form-control" name="nombreDueno" id="nombreDueno"
+                                        placeholder="Nombre del dueño" />
+                                    <br />
+                                    <p>Fecha de la cita</p>
+                                    <input type="date" class="form-control" name="fecha" id="fecha" />
+                                    <br />
+                                    <p>Hora de la cita</p>
+                                    <input type="time" class="form-control" name="hora" id="hora"/>
+                                    <br />
+                                    <input type="text" class="form-control" name="motivo" id="motivo"
+                                        placeholder="Motivo de la cita" />
+                                    <br />
+                                </div>
+                                <div class="card-footer">
+                                    <a class="btn btn-secondary" href="/listarCita">Cancelar</a>
+                                    <button type="submit" class="btn btn-primary">Guardar cita</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+        </div>
+    </main>
+    <footer class="footer mt-auto py-3 bg-light">
+        <%- include('../secciones/footer'); %>
+    </footer>
+
+</body>
+</html>
